@@ -24,6 +24,27 @@ title: Home
   </ul>
 </section>
 
+<section class="docs-section" id="preprints" aria-labelledby="preprints-heading">
+  <div class="section-heading">
+    <p class="section-kicker">Research</p>
+    <h2 id="preprints-heading">Preprints</h2>
+  </div>
+  <div class="publication-list">
+    {% for paper in site.data.preprints.papers %}
+      <article class="publication-card">
+        <div class="publication-heading">
+          <h3>{{ paper.title }}</h3>
+          <div class="publication-links" aria-label="Links for {{ paper.title | strip_html }}">
+            <a href="{{ paper.paper_url }}" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </div>
+        <p class="publication-authors">{{ paper.authors }}</p>
+        <p class="publication-venue">{{ paper.venue }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="docs-section" id="publications" aria-labelledby="publications-heading">
   <div class="section-heading">
     <p class="section-kicker">Research</p>

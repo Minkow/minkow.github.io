@@ -1,0 +1,15 @@
+papers:
+  - title: "A Tight Dimension Bound for Counting Weisfeiler–Leman on Finite Groups"
+    authors: "<b>Minyu Chen</b>, Guoqiang Li"
+    venue: "Preprint, 2026"
+    paper_url: "https://arxiv.org/abs/2612.27922"
+
+  - title: "Finite quasigroup isomorphism in n<sup>O((log n)<sup>1−ε</sup>)</sup> time"
+    authors: "<b>Minyu Chen</b>, Guoqiang Li"
+    venue: "Preprint, 2026"
+    paper_url: "https://arxiv.org/abs/2612.35992"
+
+  - title: "Graph Isomorphism in 2<sup>o(log<sup>2</sup> n)</sup> Time via Common Extensions of Local Bijections"
+    authors: "<b>Minyu Chen</b>, Guoqiang Li"
+    venue: "Preprint, 2026"
+    paper_url: "https://arxiv.org/abs/2612.35979"
